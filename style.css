@@ -1,0 +1,125 @@
+body{
+
+    font-family: Arial, sans-serif;
+    background-color:#efd5e2;
+
+}
+
+.container{
+
+    width:950px;
+    margin:30px auto;
+    background:#d8ecfd;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgb(78, 129, 177);
+
+}
+
+.listContainer{
+
+    width:800px;
+    margin:auto;
+    background:#d8ecfd;
+
+}
+
+legend{
+
+    text-align:center;
+    font-size:50px;
+    font-weight:bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif, sans-serif;
+
+}
+fieldset{
+
+    border:2px solid black;
+
+}
+
+td{
+
+    
+    margin-top:10px;
+    font-weight:bold;
+
+}
+
+.required{
+
+    color:red;
+
+}
+
+input,select{
+
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+
+}
+
+button{
+
+    display:block;
+    margin:20px auto;
+    padding:10px 25px;
+    background:green;
+    color:white;
+    border:none;
+    cursor:pointer;
+    margin-top:30px;
+}
+
+button:hover{
+
+    background:darkgreen;
+
+}
+
+.error{
+
+    color:red;
+    font-size:14px;
+    margin-bottom:8px;
+
+}
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+table,th,td{
+
+    border:1px solid black;
+
+}
+
+th{
+
+    background:#dddddd;
+
+}
+
+th,td{
+
+    padding:10px;
+    text-align:center;
+
+}
+h2{
+
+    text-align:center;
+    font-size:30px;
+    font-weight:bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif, sans-serif;
+    
+}
+listContainer{
+    background:#4e6b9c;
+    width:950px;
+}

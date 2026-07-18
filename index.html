@@ -1,0 +1,95 @@
+<html>
+<head>
+    <title>Student Registration</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <fieldset> 
+        <legend>Student Registration Form</legend>
+ <div class="container">
+     
+     <form onsubmit="return registerStudent()">
+
+     <table>
+      <tr>
+       <td>First Name <span class="required">*</span></td>
+       <td><input type="text" id="fname"></td>
+       <td><p id="fnameError" style="color: red"></p></td>
+      </tr>
+
+      <tr>
+        <td>Last Name <span class="required">*</span></td>
+        <td><input type="text" id="lname"></td>
+        <td><p id="lnameError" style="color: red"></p></td>
+     </tr>
+
+     <tr>
+        <td>Student ID <span class="required">*</span></td>
+        <td><input type="text" id="sid"></td>
+        <td><p id="sidError" style="color: red"></p></td>
+     </tr>
+
+     <tr>
+        <td>Email <span class="required">*</span></td>
+        <td><input type="text" id="email"></td>
+        <td><p id="emailError" style="color: red"></p></td>
+     </tr>
+
+    <tr>
+        <td>Credit Completed <span class="required">*</span></td>
+        <td><input type="number" id="credit"></td>
+        <td><p id="creditError" style="color: red"></p></td>
+                </tr>
+
+                <tr>
+                    <td><label>Department <span class="required">*</span></label></td>
+                    <td>
+                        <select id="department">
+                            <option value="">Select Department</option>
+                            <option>CSE</option>
+                            <option>EEE</option>
+                            <option>BBA</option>
+                        </select>
+                    </td>
+                    <td><p id="departmentError" style="color: red"></p></td>
+                </tr>
+
+            </table>
+
+             <button type="submit">Submit</button>
+
+        </form>
+
+    </div>
+
+    <div class="listContainer">
+
+        <h2>Registered Students</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Name</th>
+                    <th>Student ID</th>
+                    <th>Email</th>
+                    <th>Credit</th>
+                    <th>Department</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="studentList">
+
+            </tbody>
+
+        </table>
+
+    </div>
+    
+ </fieldset> 
+ </body>
+</html>
